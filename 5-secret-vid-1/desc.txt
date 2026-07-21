@@ -1,4 +1,13 @@
+title:
+tokui ten
+特異点
+
+japanese for singularity
+
+
+description:
 Genjitsu ga hōkai suru mugen no mitsudo no ten
+現実　が　崩壊　する　無限　の　密度　の　点/天
 
 japanese for
 the heaven of infinite density where reality collapses
